@@ -471,7 +471,7 @@ a {
 }
 
 .section-header {
-  max-width: 640px;
+  max-width: 960px;
   margin-bottom: 60px;
 }
 
@@ -660,12 +660,12 @@ footer {
 
 .page-header p {
   font-size: 1.1rem;
-  max-width: 700px;
+  max-width: 960px;
 }
 
 .content-block {
-  max-width: 800px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
 }
 
 .content-block h2 {
