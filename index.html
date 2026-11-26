@@ -111,14 +111,18 @@
   </div>
   <div class="nav-spacer"></div>
 
-  <!-- HERO -->
-  <section aria-labelledby="hero-heading" id="hero">
-    <div class="hero-bg-text">AOURA GROUP</div>
+    <!-- HERO -->
+  <section aria-labelledby="hero-heading" id="hero" class="hero-interactive">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-bg-text" aria-hidden="true">AOURA GROUP</div>
     <div class="hero-content">
-      <div class="typewriter-container">
-        <h1 class="typewriter" id="hero-heading">Aoura Group</h1>
+      <div class="hero-pill-badge"><span class="hero-dot"></span> UAE Holding Company · Dubai &amp; Sharjah</div>
+      <h1 class="hero-title-anim" id="hero-heading">Aoura Group</h1>
+      <p class="hero-sub-anim">Powering B2B Supply Chains, Marketplace Growth, Proprietary AI &amp; Venture Capital in the UAE</p>
+      <div class="hero-ctas hero-ctas-anim">
+        <a href="#divisions" class="btn">Explore Divisions</a>
+        <a href="contact.html" class="btn btn-outline">Partner With Us</a>
       </div>
-      <p class="hero-sub">Powering Regional Commerce in the UAE</p>
     </div>
   </section>
 
@@ -126,10 +130,10 @@
   <section class="metrics-band" aria-label="Group Footprint">
     <div class="container">
       <div class="metrics-grid">
-        <div class="metric-item"><div class="metric-val">4</div><div class="metric-lbl">Operating Divisions</div></div>
-        <div class="metric-item"><div class="metric-val">86+</div><div class="metric-lbl">Active B2B &amp; Retail SKUs</div></div>
-        <div class="metric-item"><div class="metric-val">2</div><div class="metric-lbl">UAE Warehouses (Dubai &amp; Sharjah)</div></div>
-        <div class="metric-item"><div class="metric-val">7</div><div class="metric-lbl">Emirates Covered</div></div>
+        <div class="metric-item"><div class="metric-val" data-target="4">4</div><div class="metric-lbl">Operating Divisions</div></div>
+        <div class="metric-item"><div class="metric-val" data-target="86" data-suffix="+">86+</div><div class="metric-lbl">Active B2B &amp; Retail SKUs</div></div>
+        <div class="metric-item"><div class="metric-val" data-target="2">2</div><div class="metric-lbl">UAE Warehouses (Dubai &amp; Sharjah)</div></div>
+        <div class="metric-item"><div class="metric-val" data-target="7">7</div><div class="metric-lbl">Emirates Covered</div></div>
       </div>
     </div>
   </section>
@@ -173,6 +177,51 @@
           <span class="sp-action-btn">Discover Aoura Investments</span>
         </a>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span><b>Aoura Group</b> · Dubai &amp; Sharjah</span>
+      <span><b>Aoura Products</b> · 86+ B2B &amp; Retail SKUs</span>
+      <span><b>E-Commerce Services</b> · Amazon.ae &amp; Noon Growth</span>
+      <span><b>Aoura Technologies</b> · Proprietary AI &amp; Operations</span>
+      <span><b>Aoura Investments</b> · Strategic UAE Ventures</span>
+      <span><b>Aoura Group</b> · Dubai &amp; Sharjah</span>
+      <span><b>Aoura Products</b> · 86+ B2B &amp; Retail SKUs</span>
+      <span><b>E-Commerce Services</b> · Amazon.ae &amp; Noon Growth</span>
+      <span><b>Aoura Technologies</b> · Proprietary AI &amp; Operations</span>
+      <span><b>Aoura Investments</b> · Strategic UAE Ventures</span>
+    </div>
+  </div>
+
+  <!-- GROUP SYNERGY -->
+  <section class="section" id="synergy">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Holding Strategy</span>
+        <h2>Built as One Integrated Ecosystem</h2>
+        <div class="divider"></div>
+        <p>Each Aoura division strengthens the others—combining physical UAE inventory, marketplace execution, and internal automation.</p>
+      </div>
+      <div class="synergy-grid">
+        <div class="inst-card reveal">
+          <span class="eyebrow">01 · Physical Supply</span>
+          <h3>UAE Stock &amp; Distribution</h3>
+          <p>Warehouses in Deira (Dubai) and Sajjah Industrial (Sharjah) keep packaging, copy paper, Stanley® tools, and Red Wing® gear ready for fast UAE dispatch.</p>
+        </div>
+        <div class="inst-card reveal">
+          <span class="eyebrow">02 · Marketplace Execution</span>
+          <h3>Amazon.ae &amp; Noon Growth</h3>
+          <p>Dedicated catalog, pricing, and advertising teams scale brands across regional marketplaces while turning B2B demand into direct wholesale relationships.</p>
+        </div>
+        <div class="inst-card reveal">
+          <span class="eyebrow">03 · Proprietary Tech &amp; Capital</span>
+          <h3>AI &amp; Strategic Ventures</h3>
+          <p>In-house operations software and strategic investments back high-velocity commerce, automation, and regional infrastructure plays.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -235,5 +284,35 @@
   </footer>
 
   <script src="script.js" defer></script>
+
+  <script>
+    (function(){
+      var hero=document.getElementById('hero');
+      if(hero){
+        hero.addEventListener('mousemove',function(e){
+          var r=hero.getBoundingClientRect();
+          hero.style.setProperty('--mx',(e.clientX-r.left)+'px');
+          hero.style.setProperty('--my',(e.clientY-r.top)+'px');
+        });
+      }
+      var counters=document.querySelectorAll('.metric-val[data-target]');
+      if(counters.length && 'IntersectionObserver' in window){
+        var cObs=new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if(!en.isIntersecting)return;
+            var el=en.target,target=parseInt(el.dataset.target,10),suf=el.dataset.suffix||'',start=0,dur=900,t0=performance.now();
+            cObs.unobserve(el);
+            function tick(now){
+              var p=Math.min((now-t0)/dur,1),ease=1-Math.pow(1-p,3);
+              el.textContent=Math.round(start+(target-start)*ease)+suf;
+              if(p<1)requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+          });
+        },{threshold:0.3});
+        counters.forEach(function(c){cObs.observe(c);});
+      }
+    })();
+  </script>
 </body>
 </html>
