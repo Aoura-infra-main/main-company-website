@@ -795,3 +795,45 @@ footer {
 @keyframes marqueeScroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
 .sp-card:nth-child(1){transition-delay:0ms}.sp-card:nth-child(2){transition-delay:70ms}.sp-card:nth-child(3){transition-delay:140ms}.sp-card:nth-child(4){transition-delay:210ms}
 @media(prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+/* ── MOBILE-FIRST UNCLUTTERED UX (<=768px) ── */
+@media(max-width:768px){
+  html{font-size:15px}
+  :root{--section-pad:44px;--nav-h:58px}
+  .container{padding:0 16px}
+  .nav{width:calc(100% - 24px);top:10px}
+  .nav-wrap{top:10px}
+  .nav-inner{padding:0 14px}
+  #hero,.hero-interactive{min-height:auto !important;padding:calc(var(--nav-h) + 42px) 0 40px !important}
+  .hero-content{padding:0 16px !important}
+  .hero-bg-text,.marquee-band{display:none !important}
+  .hero-pill-badge{font-size:.64rem;padding:5px 12px;margin-bottom:14px}
+  .hero-title-anim{font-size:2.35rem !important;margin-bottom:12px}
+  .hero-sub-anim{font-size:.82rem;letter-spacing:.05em}
+  .hero-ctas{margin-top:20px;gap:10px}
+  .hero-ctas .btn{padding:11px 18px;font-size:.78rem;flex:1;min-width:140px;text-align:center}
+  .metrics-band{padding:24px 0}
+  .metrics-grid{gap:14px}
+  .metric-val{font-size:1.6rem}
+  .metric-lbl{font-size:.66rem}
+  .section{padding:40px 0}
+  .section-header{margin-bottom:24px !important}
+  .section-header h2{font-size:1.65rem !important}
+  /* Horizontal swipe cards to cut vertical scroll on phones */
+  .sp-grid,.synergy-grid{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:12px;padding-bottom:8px;scrollbar-width:none}
+  .sp-grid::-webkit-scrollbar,.synergy-grid::-webkit-scrollbar{display:none}
+  .sp-grid .sp-card,.synergy-grid .inst-card{flex:0 0 82%;scroll-snap-align:start;padding:20px !important}
+  .sp-card h3,.inst-card h3{font-size:1.15rem}
+  .sp-card p,.inst-card p{font-size:.86rem;line-height:1.55;margin-bottom:14px !important}
+  .insights-banner{padding:48px 16px !important}
+  .insights-banner h2{font-size:1.85rem !important;margin-bottom:12px !important}
+  .insights-banner p{font-size:.9rem !important;margin-bottom:22px !important}
+  .page-header{padding:calc(var(--nav-h) + 38px) 0 32px !important}
+  .page-header h1{font-size:2rem !important}
+  .cat-links-grid{grid-template-columns:1fr 1fr !important;gap:8px}
+  .cat-link-btn{padding:11px 12px;font-size:.78rem}
+  footer{padding:36px 0 24px}
+  .footer-grid{grid-template-columns:1fr 1fr !important;gap:20px !important;margin-bottom:24px}
+  .footer-grid>div:first-child{grid-column:1 / -1}
+  .footer-bottom{padding-top:16px;gap:8px}
+}
