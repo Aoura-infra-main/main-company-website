@@ -54,3 +54,18 @@
     });
   }
 })();
+
+// Safe DOM logo fallback (replaces inline onerror/outerHTML)
+document.querySelectorAll('img[src="logo.png"]').forEach(function (img) {
+  img.addEventListener('error', function () {
+    var span = document.createElement('span');
+    span.className = img.closest('footer') ? 'footer-brand' : 'nav-brand-fallback';
+    span.textContent = 'Aoura Group';
+    img.replaceWith(span);
+  }, { once: true });
+});
+document.querySelectorAll('img[src="aoura-investments-logo.png"]').forEach(function (img) {
+  img.addEventListener('error', function () {
+    img.style.display = 'none';
+  }, { once: true });
+});
