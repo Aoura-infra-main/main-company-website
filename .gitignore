@@ -2,3 +2,16 @@
 Thumbs.db
 *.tmp
 
+# never publish secrets, notes or working files (GitHub Pages serves every committed file)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.md
+CONTEXT.md
+OLD/
+node_modules/
+*.xlsx
+*.csv

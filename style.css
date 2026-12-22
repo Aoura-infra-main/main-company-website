@@ -844,3 +844,22 @@ html { scrollbar-gutter: stable; }
 .nav-wrap { view-transition-name: site-nav; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* ── PHONE & TABLET POLISH ── */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+img, video { max-width: 100%; height: auto; }
+/* Tablets: 7 menu items don't fit on one line below 1100px, so use the menu button */
+@media (max-width: 1100px) {
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+}
+@media (max-width: 768px) {
+  .eyebrow, .footer-col-title, .footer-copy, .metric-lbl, .hero-pill-badge { font-size: 12px; }
+  .btn, .btn-outline, .cat-link-btn { font-size: 13px; min-height: 44px; }
+  .nav-hamburger { width: 44px; height: 44px; }
+  .mobile-drawer a { min-height: 44px; display: flex; align-items: center; }
+  footer a { display: inline-block; padding: 6px 0; }
+  input, select, textarea { font-size: 16px; }
+}
+/* Phones: show the hero headline immediately (faster Largest Contentful Paint) */
+@media (max-width: 768px) { .hero-title-anim, .hero-sub-anim { animation: none; } }
