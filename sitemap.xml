@@ -6,7 +6,7 @@
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://aouragrp.com/</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -24,13 +24,13 @@
   </url>
   <url>
     <loc>https://aouragrp.com/ecommerce-services.html</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://aouragrp.com/technologies.html</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://aouragrp.com/contact.html</loc>
-    <lastmod>2026-11-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.70</priority>
   </url>
