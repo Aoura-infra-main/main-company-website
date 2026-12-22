@@ -28,7 +28,8 @@
 
 <!-- JSON-LD Structured Data Schema -->
 
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "Aoura Products Expands Hardware Distribution with Stanley Professional Hand Tools Line",
@@ -38,12 +39,12 @@
   ],
   "datePublished": "2026-10-24T08:00:00+04:00",
   "dateModified": "2026-10-24T08:00:00+04:00",
-  "author": [
-    {
-      "@type": "Organization",
-      "name": "Aoura Products Press Office"
-    }
-  ],
+  "author": {
+    "@type": "Organization",
+    "@id": "https://aouragrp.com/insights/editorial-team.html#team",
+    "name": "Aoura Editorial Team",
+    "url": "https://aouragrp.com/insights/editorial-team.html"
+  },
   "publisher": {
     "@type": "Organization",
     "@id": "https://aouragrp.com/#organization",
@@ -62,7 +63,8 @@
     "@type": "WebSite",
     "@id": "https://aouragrp.com/#website"
   }
-}</script>
+}
+</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -134,29 +136,18 @@
     <a href="../../contact.html">Contact</a>
   </div>
   <div class="nav-spacer"></div>
-  <div class="ins-subnav" aria-label="Insights sections">
-    <div class="ins-subnav-inner">
-      <a class="ins-subnav-title" href="../">Aoura Insights</a>
-      <a class="ins-subnav-link" href="../product-launches.html">Product Launches</a>
-      <a class="ins-subnav-link" href="../newsroom.html">Newsroom &amp; Guides</a>
-      <a class="ins-subnav-link" href="../company-updates.html">Company Updates</a>
-      <button class="search-trigger" id="open-search-btn" aria-label="Search Insights">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-      </button>
-    </div>
-  </div>
   <div class="ins">
 <!-- Pre-rendered Article Title Header -->
-<header class="article-header" id="read-header">
+<header class="page-header article-header" id="read-header">
 <div class="container">
 <div class="reading-container">
-<span class="article-category-label">Product Launches</span>
+<p class="eyebrow article-crumbs"><a href="../">Insights</a> / <a href="../product-launches.html">Product Launches</a></p>
 <h1 class="article-title">Aoura Products Expands Hardware Distribution with Stanley Professional Hand Tools Line</h1>
 <p class="article-subtitle">Integrating globally trusted jobsite cutting and measurement equipment into Aoura’s regional fulfillment network, led by the Stanley 18mm Snap-Off Knife and 5M Auto-Lock Tape Measure.</p>
 <div class="article-meta-group">
 <div class="article-author-info">
-<div class="article-author-avatar">A</div>
-<span class="article-author-name">Aoura Products Press Office</span>
+<div class="article-author-avatar">AE</div>
+<a class="article-author-name" href="../editorial-team.html">Aoura Editorial Team</a>
 </div>
 <span class="text-meta" style="margin-left:auto;">October 24, 2026  •  5 MIN READ</span>
 </div>
@@ -278,7 +269,7 @@
 <div class="procurement-cta-box">
     <h3>Ready to Order for Your Facility?</h3>
     <p>Available for immediate UAE dispatch in retail and wholesale master cartons with flexible commercial terms.</p>
-    <a href="https://products.aouragrp.com/products/stanley.html" class="btn" target="_blank" rel="noopener">View Stanley Tools Catalog &rarr;</a>
+    <a href="https://products.aouragrp.com/products/stanley.html" class="btn">View Stanley Tools Catalog &rarr;</a>
 </div>
 </article>
 <!-- Right Sidebar: Interactive Controls -->
@@ -328,7 +319,7 @@
           <p class="footer-col-title">Ecosystem &amp; Company</p>
           <ul class="footer-col-links">
             <li><a href="../../about.html">About Aoura Group</a></li>
-            <li><a href="https://products.aouragrp.com/products.html" target="_blank" rel="noopener noreferrer">Products Catalog ↗</a></li>
+            <li><a href="https://products.aouragrp.com/products.html">Products Catalog ↗</a></li>
             <li><a href="../../insights/">Aoura Insights</a></li>
             <li><a href="../../contact.html">Contact Us</a></li>
           </ul>

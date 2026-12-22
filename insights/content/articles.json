@@ -4,7 +4,7 @@
     "category": "Product Launches",
     "title": "Aoura Products Launches High-Density 700g Double-Sided Dotted Safety Gloves",
     "subtitle": "Expanding the B2B personal protective equipment (PPE) catalog with dual-sided PVC traction dots and heavy-duty 700g ribbed knit construction engineered for UAE logistics and manufacturing operations.",
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "date": "October 30, 2026",
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-dotted-gloves-hero.jpg",
@@ -23,7 +23,7 @@
     "category": "Product Launches",
     "title": "Aoura Products Expands Hardware Distribution with Stanley Professional Hand Tools Line",
     "subtitle": "Integrating globally trusted jobsite cutting and measurement equipment into Aoura’s regional fulfillment network, led by the Stanley 18mm Snap-Off Knife and 5M Auto-Lock Tape Measure.",
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "date": "October 24, 2026",
     "readingTime": "5 MIN READ",
     "coverImage": "assets/images/stanley-snap-off-knife-18mm.jpg",
@@ -42,7 +42,7 @@
     "category": "Company Updates",
     "title": "Aoura Group Acquires Alphalake Technologies",
     "subtitle": "Strategic acquisition strengthens Aoura Group's technology capabilities and accelerates software development initiatives across the organization.",
-    "author": "Aoura Group Press Office",
+    "author": "Aoura Editorial Team",
     "date": "June 23, 2026",
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-technologies-logo.jpg",
@@ -59,7 +59,7 @@
     "category": "Newsroom",
     "title": "How to Sell on Amazon UAE While Working Full Time: The Complete Guide",
     "subtitle": "A step-by-step roadmap for corporate professionals to build a profitable Amazon FBA side business in the UAE without sacrificing their primary income.",
-    "author": "Aoura E-commerce Services",
+    "author": "Aoura Editorial Team",
     "date": "June 23, 2026",
     "readingTime": "9 MIN READ",
     "coverImage": "assets/images/sell-on-amazon-uae-working-full-time.png",
@@ -76,7 +76,7 @@
     "category": "Newsroom",
     "title": "Aoura E-Commerce Service: The Complete Guide to Selling on Amazon & Noon UAE",
     "subtitle": "How Dubai's premier e-commerce agency provides end-to-end account management, verified sourcing, product photography, and high-ROAS advertising to scale online brands.",
-    "author": "Aoura E-commerce Services",
+    "author": "Aoura Editorial Team",
     "date": "June 22, 2026",
     "readingTime": "9 MIN READ",
     "coverImage": "assets/images/aoura-ecommerce-services.png",
@@ -93,7 +93,7 @@
     "category": "Newsroom",
     "title": "How to Find a Winning Product on Amazon UAE: The Aoura Process",
     "subtitle": "The exact 5-step data-driven validation process to identify high-margin, high-demand products and avoid costly launching mistakes in the UAE e-commerce market.",
-    "author": "Aoura E-commerce Services",
+    "author": "Aoura Editorial Team",
     "date": "June 21, 2026",
     "readingTime": "8 MIN READ",
     "coverImage": "assets/images/find-winning-product-amazon-uae.jpg",
@@ -110,7 +110,7 @@
     "category": "Newsroom",
     "title": "Amazon vs Noon UAE: The Ultimate E-commerce Seller Comparison",
     "subtitle": "An in-depth analysis of audience demographics, commission structures, logistics pathways, and seller support on the UAE's two dominant retail marketplaces.",
-    "author": "Aoura E-commerce Services",
+    "author": "Aoura Editorial Team",
     "date": "June 20, 2026",
     "readingTime": "5 MIN READ",
     "coverImage": "assets/images/amazon-vs-noon-uae.jpg",
@@ -127,7 +127,7 @@
     "category": "Product Launches",
     "title": "Aoura Products Launches High-Precision Laser Protective Lenses for Handheld Fiber Laser Welders",
     "subtitle": "Expanding B2B industrial consumables catalog with premium 1064nm protective window lenses optimized for the UAE’s manufacturing sector.",
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "date": "June 15, 2026",
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/laser-lenses.png",
@@ -144,7 +144,7 @@
     "category": "Product Launches",
     "title": "Aoura Products Launches MASUMA MOX-130 Japanese Windshield Washer Fluid",
     "subtitle": "Expanding the automotive consumables catalog with a premium 1:100 dilution windshield washer formula designed for maximum visibility and value.",
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "date": "July 10, 2026",
     "readingTime": "2 MIN READ",
     "coverImage": "assets/images/masuma-washer-fluid.jpg",
@@ -157,24 +157,6 @@
     "featured": true
   },
   {
-    "id": "aoura-store-launch",
-    "category": "Company Updates",
-    "title": "Aoura Store Update: Now Aoura Products",
-    "subtitle": "The Aoura Store has moved. The full B2B catalog is now at products.aouragrp.com.",
-    "author": "Aoura Corporate Communications",
-    "date": "July 10, 2026",
-    "readingTime": "3 MIN READ",
-    "coverImage": "assets/images/aoura-store-logo.jpg",
-    "tags": [
-      "Aoura Store",
-      "Aoura Technology",
-      "E-Commerce",
-      "B2B",
-      "Aoura Products"
-    ],
-    "featured": false
-  },
-  {
     "id": "aoura-a3-self-healing-cutting-mat-uae",
     "title": "Aoura Products Launches Double-Sided A3 Self-Healing Cutting Mat for UAE Workshops and Design Studios",
     "subtitle": "Heavy-duty 3mm matte PVC cutting surface featuring dual Metric (45×30 cm) and Imperial (17×11 inch) grids with 45° and 60° angle guides.",
@@ -183,7 +165,7 @@
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-a3-cutting-mat.jpg",
     "featured": false,
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "tags": [
       "Product Launches"
     ]
@@ -197,7 +179,7 @@
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-corrugated-cartons.jpg",
     "featured": false,
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "tags": [
       "Product Launches"
     ]
@@ -211,7 +193,7 @@
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-safety-glasses.jpg",
     "featured": true,
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "tags": [
       "Product Launches"
     ]
@@ -225,7 +207,7 @@
     "readingTime": "4 MIN READ",
     "coverImage": "assets/images/aoura-zaina-tissues.jpg",
     "featured": false,
-    "author": "Aoura Products Press Office",
+    "author": "Aoura Editorial Team",
     "tags": [
       "Product Launches"
     ]

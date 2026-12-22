@@ -837,3 +837,10 @@ footer {
   .footer-grid>div:first-child{grid-column:1 / -1}
   .footer-bottom{padding-top:16px;gap:8px}
 }
+
+/* ── SEAMLESS PAGE-TO-PAGE NAVIGATION ── */
+html { scrollbar-gutter: stable; }
+@view-transition { navigation: auto; }
+.nav-wrap { view-transition-name: site-nav; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
