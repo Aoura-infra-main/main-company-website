@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting… | Aoura Insights</title>
+    <script>
+        (function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const articleId = urlParams.get('id');
+            if (articleId && /^[a-z0-9-]+$/.test(articleId)) {
+                window.location.replace(`articles/${articleId}.html`);
+            } else {
+                window.location.replace('./');
+            }
+        })();
+    </script>
+    <meta name="robots" content="noindex">
+<meta name="geo.region" content="AE-DU"/>
+<meta name="geo.placename" content="Dubai"/>
+<meta property="og:locale" content="en_AE"/>
+</head>
+<body>
+    <p>Redirecting to the article... If you are not redirected, please click <a href="./">here</a>.</p>
+</body>
+</html>

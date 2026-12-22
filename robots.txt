@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /insights/article.html?id=*
 
 # Explicitly allow AI Search bots and Generative crawlers
 User-agent: GPTBot
@@ -21,3 +22,4 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://aouragrp.com/sitemap.xml
+Sitemap: https://aouragrp.com/sitemap-news.xml
