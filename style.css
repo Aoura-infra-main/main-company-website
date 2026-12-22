@@ -863,3 +863,11 @@ img, video { max-width: 100%; height: auto; }
 }
 /* Phones: show the hero headline immediately (faster Largest Contentful Paint) */
 @media (max-width: 768px) { .hero-title-anim, .hero-sub-anim { animation: none; } }
+
+/* ── FAQ list: bordered panel with dividers ── */
+#faq .faq-items{max-width:960px;margin-top:28px;border:1px solid rgba(0,0,0,.12);border-radius:14px;background:var(--white);overflow:hidden}
+#faq .faq-item{padding:24px 32px}
+#faq .faq-item + .faq-item{border-top:1px solid rgba(0,0,0,.1)}
+#faq .faq-item h3{font-family:var(--font-body);font-size:1.05rem;font-weight:600;color:var(--black);margin:0 0 8px;line-height:1.4}
+#faq .faq-item p{margin:0;line-height:1.7}
+@media(max-width:768px){#faq .faq-item{padding:18px 20px}#faq .faq-item h3{font-size:16px}#faq .faq-item p{font-size:15px}}
