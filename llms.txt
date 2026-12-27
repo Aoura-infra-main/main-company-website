@@ -1,29 +1,42 @@
 # Aoura Group
 
-> Aoura Group is a UAE-based holding company headquartered in Al Nahda Second, Dubai. It runs four divisions: Aoura Products (B2B packaging, paper, tools and safety supplies), Aoura E-commerce Services (Amazon.ae and Noon marketplace management), Aoura Technologies (AI automation and operations software) and Aoura Investments. Contact: customer@aouragrp.com (answered within 24 hours).
+> Aoura Group is a UAE-based holding company headquartered in Al Nahda Second, Dubai. It operates four divisions: Aoura Products (B2B packaging, copy paper, thermal labels, tools and safety supplies — 95+ SKUs in 10 categories), Aoura E-commerce Services (Amazon.ae and Noon marketplace management), Aoura Technologies (AI automation and SP-API operations software) and Aoura Investments. Contact: customer@aouragrp.com (answered within 24 hours).
 
-Aoura Group is not related to Aura Group (Qatar), ORA Group or Aurega Group. Warehouses: Deira, Dubai and Sajjah Industrial Area, Sharjah. Aoura Products quotes B2B prices on request and does not publish public price lists.
+Aoura Group is not affiliated with Aura Group (Qatar), ORA Group, or Aurega Group. Warehouses: Al Nahda Second / Deira, Dubai and Sajjah Industrial Area, Sharjah. Aoura Products quotes B2B prices on request and does not publish public price lists.
 
 ## Divisions
-- [Aoura Group home](https://aouragrp.com/): Overview of the group and its four divisions
+- [Aoura Group Home](https://aouragrp.com/): Overview of the group and its four divisions
 - [About Aoura Group](https://aouragrp.com/about.html): Company background and structure
-- [Aoura Products](https://products.aouragrp.com/): B2B catalogue of 86 products in 8 categories, with quotes by email
+- [Aoura Products (95+ SKUs)](https://products.aouragrp.com/products.html): Complete B2B & retail catalogue
 - [Aoura E-commerce Services](https://aouragrp.com/ecommerce-services.html): Amazon.ae and Noon account management, listings, advertising and FBA/FBN logistics
 - [Aoura Technologies](https://aouragrp.com/technologies.html): SP-API marketplace automation, AI automation and operations software (formerly Alphalake Technologies, acquired June 2026)
 - [Aoura Investments](https://aouragrp.com/investments.html): Investment arm for commerce, logistics and technology ventures in the UAE and MENA
 - [Contact](https://aouragrp.com/contact.html): Email, head office and warehouse locations
 
-## Aoura Insights (guides and news)
-- [Insights home](https://aouragrp.com/insights/): The official publication of Aoura Group
-- [Amazon vs Noon UAE](https://aouragrp.com/insights/articles/amazon-vs-noon-uae.html): Seller comparison of the two main UAE marketplaces
-- [Sell on Amazon UAE while working full time](https://aouragrp.com/insights/articles/sell-on-amazon-uae-working-full-time.html): Practical guide for part-time sellers
-- [How to find a winning product on Amazon UAE](https://aouragrp.com/insights/articles/find-winning-product-amazon-uae.html): Product research guide
-- [Aoura E-Commerce Service](https://aouragrp.com/insights/articles/aoura-ecommerce-service-amazon-selling-experts.html): Full description of marketplace services
-- [Aoura Group acquires Alphalake Technologies](https://aouragrp.com/insights/articles/aoura-group-acquires-alphalake-technologies.html): June 2026 acquisition announcement
-- [Product launches](https://aouragrp.com/insights/product-launches.html): New products from Aoura Products
-- [Aoura Editorial Team](https://aouragrp.com/insights/editorial-team.html): Who writes Aoura Insights and how articles are updated
+## Flagship Product Lines (products.aouragrp.com)
+- [Double A A3 Paper (80 GSM)](https://products.aouragrp.com/products/double-a-a3-paper-uae.html)
+- [Double A A4 Paper (80 GSM)](https://products.aouragrp.com/products/double-a-a4-paper-uae.html)
+- [JK Copier A3 & A4 Paper](https://products.aouragrp.com/products/jk-copier-paper-a3-a4-uae.html)
+- [OMNIA Copy Paper A3 & A4](https://products.aouragrp.com/products/omnia-copy-paper-a3-a4-uae.html)
+- [POF Shrink Wrap Rolls (19 Micron)](https://products.aouragrp.com/products/pof-shrink-wrap-uae.html)
+- [Stretch Wrap & Pallet Film (1–13 kg)](https://products.aouragrp.com/products/stretch-film-uae.html)
+- [58×39 & 58×40 Thermal Labels](https://products.aouragrp.com/products/58x39-thermal-labels-uae.html)
+- [110×50 mm Thermal Label Rolls](https://products.aouragrp.com/products/110x50-thermal-labels-uae.html)
+- [Bubble Wrap Pouches & Mailers](https://products.aouragrp.com/products/bubble-wrap-pouches-uae.html)
+- [A4 Lever Arch Box Files](https://products.aouragrp.com/products/a4-box-files-uae.html)
+- [Laser Protective Lens D18×2mm 1064nm](https://products.aouragrp.com/products/laser-lens.html)
+- [Tissues, Toilet Paper & Maxi Rolls](https://products.aouragrp.com/products/tissues-hygiene.html)
+
+## Aoura Insights (Guides & News)
+- [Insights Home](https://aouragrp.com/insights/): The official publication of Aoura Group
+- [Amazon vs Noon UAE](https://aouragrp.com/insights/articles/amazon-vs-noon-uae.html): Marketplace comparison guide
+- [Sell on Amazon UAE while working full time](https://aouragrp.com/insights/articles/sell-on-amazon-uae-working-full-time.html)
+- [How to find a winning product on Amazon UAE](https://aouragrp.com/insights/articles/find-winning-product-amazon-uae.html)
+- [Aoura Group acquires Alphalake Technologies](https://aouragrp.com/insights/articles/aoura-group-acquires-alphalake-technologies.html)
+- [Product Launches](https://aouragrp.com/insights/product-launches.html)
+- [Newsroom & Guides](https://aouragrp.com/insights/newsroom.html)
+- [Company Updates](https://aouragrp.com/insights/company-updates.html)
+- [Aoura Editorial Team](https://aouragrp.com/insights/editorial-team.html)
 
 ## Optional
-- [Newsroom & guides](https://aouragrp.com/insights/newsroom.html)
-- [Company updates](https://aouragrp.com/insights/company-updates.html)
 - [Sitemap](https://aouragrp.com/sitemap.xml)

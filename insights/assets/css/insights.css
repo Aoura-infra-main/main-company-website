@@ -827,3 +827,45 @@
   .article-author-name { display: inline-flex; align-items: center; min-height: 44px; }
   .toc-mobile-toggle, .mobile-toc-close { min-width: 44px; min-height: 44px; }
 }
+
+
+/* Editorial Polish & Mobile UX Upgrade (2026-12-27) */
+.ins .featured-card,
+.ins .article-card,
+.ins .briefing-card {
+  transition: transform .28s cubic-bezier(.16,1,.3,1), box-shadow .28s cubic-bezier(.16,1,.3,1), border-color .22s ease;
+  border-radius: 14px;
+}
+@media (hover: hover) {
+  .ins .featured-card:hover,
+  .ins .article-card:hover,
+  .ins .briefing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.07), 0 2px 8px rgba(0,0,0,.04);
+  }
+}
+.ins .ins-sections a,
+.ins .search-trigger {
+  transition: all .2s ease;
+  border-radius: 999px;
+}
+@media (max-width: 768px) {
+  .ins .page-header { padding: 36px 0 24px; }
+  .ins .page-header h1 { font-size: 2rem; line-height: 1.12; }
+  .ins .page-header p { font-size: .92rem; line-height: 1.55; }
+  .ins .ins-sections {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 8px;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+  }
+  .ins .ins-sections::-webkit-scrollbar { display: none; }
+  .ins .ins-sections a,
+  .ins .ins-sections .search-trigger {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
